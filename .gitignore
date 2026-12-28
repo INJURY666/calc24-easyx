@@ -1,0 +1,16 @@
+# Build artifacts
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+build/
+x64/
+Debug/
+Release/
+.vs/
+
+# Runtime user scores & temp files
+scores.tsv
+_test_scores_tmp.tsv
